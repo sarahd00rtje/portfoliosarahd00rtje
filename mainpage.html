@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Sarah Doortje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Navigation Bar -->
+<nav class="topbar">
+    <div class="topbar-content">
+        <img class="logotje" src="logo.png">
+        <div class="nav-links">
+            <a href="#work">Work</a>
+            <a href="#" onclick="openContactModal()">Contact</a>
+        </div>
+    </div>
+</nav>
+
+
+
+<!-- pop up lightbox -->
+
+<div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+        <div class="lightbox-header">
+            <div class="lightbox-stars left">
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+            </div>
+            <div class="lightbox-marquee">
+                <span id="lightboxTitle"></span>
+                <span id="lightboxTitleRepeat"></span>
+            </div>
+            <div class="lightbox-stars right">
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+            </div>
+        </div>
+
+
+ <div class="lightbox-body">
+    <video id="lightboxVideo" class="lightbox-media" style="display:none;" loop muted></video>
+    <img id="lightboxImage" class="lightbox-media" style="display:none;" src="" alt="">
+</div>
+
+
+        <div class="lightbox-footer">
+            <div class="lightbox-stars left">
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+            </div>
+            <div class="lightbox-marquee">
+                <span id="lightboxTitleBottom"></span>
+                <span id="lightboxTitleBottomRepeat"></span>
+            </div>
+            <div class="lightbox-stars right">
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+                <div class="lightbox-star"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Contact Modal -->
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close" onclick="closeContactModal()">&times;</span>
+        <h2>Get in touch!</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <p class="contact-label">Email:</p>
+                <a href="mailto:sdvanseumeren@gmail.com">sdvanseumeren@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <p class="contact-label">Instagram:</p>
+                <a href="https://www.instagram.com/doortje___001/" target="_blank">@d00rtje__001</a>
+                <br><br>
+                <a href="https://www.instagram.com/sarahd00rtje/" target="_blank">@sarahd00rtje</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<aside class="sidebar">
+    <img src="webcam-toy-photo1 (1).jpg" alt="Sarah Doortje" class="profile-img">
+    
+    <h1>//</h1>
+    <h1>my name is Sarah Doortje,</h1>
+    
+    <p>I am a 21 year old Rotterdam based graphic designer. I am a chronic daydreamer and my obsessions are: cats 😺, square grid notebooks, neon colors, pickles, parfait, Pinterest, fashion and nature (especially mountains).</p>
+    
+    <p>On a conceptual note what interest me is the digital realm and its influence on our society and identity. My signature style revolves around colour, maximalism, illustration, typography and 2000 aesthetics.</p>
+    
+    <h3>languages:</h3>
+    <ul>
+        <li>-English</li>
+        <li>-Dutch</li>
+        <li>-basics of German</li>
+    </ul>
+    
+    <h3>skills:</h3>
+    <ul>
+        <li>-All Adobe program</li>
+        <li>-Webflow (advanced)</li>
+        <li>-HTML coding (basics)</li>
+        <li>-Procreate</li>
+    </ul>
+</aside>
+
+<main class="main-content">
+        <div class="masonry-grid">
+
+            <!-- Summer Memoirs Zine -->
+            <div class="project-card">
+                <div class="image-container">
+                    <video class="project-video" src="summer memoirs.mp4" muted loop></video>
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">//summer memoirs zine</h2>
+                    <p class="project-subtitle">printed publication</p>
+                    <p class="project-description">A zine I made using my summer findings. Pictures, stickers, charms and more. Just to be able to keep it forever and savior my pictures somewhere else then in my phone gallery. I am a big collector and this was a way to organize all of my findings.</p>
+                </div>
+            </div>
+
+<!-- Material Research -->
+           <div class="project-card">
+                 <div class="image-container carousel">
+           <div class="carousel-images">
+                 <img src="polly latex.jpg" alt="Material Research 1" class="project-image active">
+                 <img src="letter a new.jpg" alt="Material Research 2" class="project-image">
+                 <img src="latex metal.jpg" alt="Material Research 3" class="project-image">
+                 <img src="outside picture.jpg" alt="Material Research 4" class="project-image">
+           </div>
+            <!-- Arrow buttons -->
+            <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+            <span>&#10094;</span>
+            </button>
+            <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+            <span>&#10095;</span>
+            </button>
+
+            </div>
+                <div class="project-content">
+                    <h2 class="project-title">//material research</h2>
+                    <p class="project-description">This project explores how liquid latex, a physical material, can be used in graphic design to create unique and dynamic effects. Instead of relying solely on digital tools, the work shows how physically manipulating materials can inspire creativity and produce interesting distortions and textures.</p>
+                    <p class="project-description" style="margin-top: 10px;">The main qualities of latexâ€”its transparency, stretchiness, and organic textureâ€”are used to challenge the usual way designers work. Experimenting with these properties, new visual possibilities and design approaches emerge.</p>
+                    <p class="project-description" style="margin-top: 10px;">The project is also interactive: latex sheets are stretched across metal frames with hooks so that viewers can touch, move, and explore the material themselves. This hands-on aspect emphasizes the material's flexibility and transformative potential.</p>
+                    <p class="project-description" style="margin-top: 10px;">Overall, the work encourages graphic designers to experiment beyond digital perfection, using traditional craft techniques like printing and making use of unconventional materials. It shows that a material's inherent properties can be a source of inspiration for creative design.</p>
+                    <p class="project-description" style="margin-top: 10px; font-style: italic;">metal frame is also handmade by me</p>
+                </div>
+            </div>
+
+<!-- Commission Poster -->
+            <div class="project-card">
+            <div class="image-container carousel">
+            <div class="carousel-images">
+            <img src="poster afsc.jpg" alt="Commission Poster 1" class="project-image active">
+            <img src="acsf2.jpg" alt="Commission Poster 2" class="project-image">
+            </div>
+        <!-- Arrow buttons -->
+        <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+            <span>&#10094;</span>
+        </button>
+        <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+            <span>&#10095;</span>
+        </button>
+    </div>
+    <div class="project-content">
+        <h2 class="project-title">//commision poster for ascf & Kleine Komedie</h2>
+        <p class="project-description">Commission poster i did for Amsterdams studenten cabaret festival, spread all over Amsterdam city and hung up at Kleine Komedie. First slide is my design, second is the final version after many itterations.</p>
+    </div>
+</div>
+
+<!-- #mecore Book -->
+            <div class="project-card">
+                <div class="image-container">
+                    <video class="project-video" src="mecore_book.mp4" muted loop></video>
+                </div>
+
+
+                <div class="project-content">
+                    <h2 class="project-title">//#mecore book</h2>
+                    <p class="project-description">This book explores how the internet has changed our perception of authenticity. Where authenticity was once something personal and sincere, it is increasingly turning into a superficial label â€” an easy-to-understand version of yourself for the outside world. Subcultures, which once served as spaces to explore individuality, are often reduced online to aesthetics and consumption. This book invites you to reflect on what it means to be yourself in a world where authenticity is increasingly reduced to a label.</p>
+                </div>
+            </div>
+
+<!-- Kleine Meisjes Worden Boos -->
+              <div class="project-card">
+            <div class="image-container carousel">
+            <div class="carousel-images">
+            <img src="kleinemeisjes.jpeg" alt="airbrush 1" class="project-image active">
+            <img src="lady1.jpeg" alt="airbrush 2" class="project-image">
+            <img src="kruisairbrush.jpeg" alt="airbrush 2" class="project-image">
+            <img src="lady2.jpeg" alt="airbrush 3" class="project-image">
+            </div>
+                   <!-- Arrow buttons -->
+        <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+            <span>&#10094;</span>
+        </button>
+        <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+            <span>&#10095;</span>
+        </button>
+    </div>
+
+                <div class="project-content">
+                    <h2 class="project-title">//'kleine meisjes worden boos'</h2>
+                    <p class="project-subtitle">assorted airbrush paintings</p>
+                </div>
+            </div>
+
+<!-- Postcard Set -->
+            <div class="project-card">
+                <div class="image-container">
+                    <video class="project-video" src="postcards.mp4" muted loop></video>
+                </div>
+
+                
+                <div class="project-content">
+                    <h2 class="project-title">//postcard set</h2>
+                    <p class="project-subtitle">printed and laminated postcards</p>
+                </div>
+            </div>
+
+         
+
+<!-- GIF -->
+<div class="project-card">
+    <div class="image-container carousel">
+        <div class="carousel-images">
+            <video class="project-image active" src="gifshape.mp4" muted loop playsinline></video>
+            <video class="project-image" src="gifsplaid.mp4" muted loop playsinline></video>
+            <video class="project-image" src="mom.mp4" muted loop playsinline></video>
+            <video class="project-image" src="shapes.mp4" muted loop playsinline></video>
+        </div>
+    </div>
+    <div class="project-content">
+        <h2 class="project-title">//gifs</h2>
+        <p class="project-subtitle">made in after effects</p>
+    </div>
+</div>
+     
+    
+                        <!-- Illustration Works -->
+            <div class="project-card">
+            <div class="image-container carousel">
+            <div class="carousel-images">
+            <img src="twins.jpg" alt="styling 1" class="project-image active">
+            <img src="schets.jpg" alt="styling 1" class="project-image">
+            <img src="drawings_grid.jpg" alt="styling 3" class="project-image">
+            <img src="schets2.jpg" alt="styling 1" class="project-image">
+            <img src="gsus girl.jpg" alt="styling 2" class="project-image">
+            <img src="drawing.jpg" alt="styling 3" class="project-image">
+            <img src="smoking girl.jpg" alt="styling 3" class="project-image">
+            <img src="horse lover.jpg" alt="styling 3" class="project-image">
+            <img src="boy.jpg" alt="styling 3" class="project-image">
+            </div>
+
+            <!-- Arrow buttons -->
+                <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+                <span>&#10094;</span>
+                </button>
+                <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+                <span>&#10095;</span>
+                </button>
+            </div>           
+                
+                <div class="project-content">
+                    <h2 class="project-title">//illustration works</h2>
+                </div>
+            </div>
+
+               <!-- Personalised Ads -->
+            <div class="project-card">
+                <div class="image-container">
+                    <video class="project-video" src="ads vid.mp4" muted loop></video>
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">//personalised ads</h2>
+                    <p class="project-subtitle">for an installation</p>
+                    <p class="project-description">As part of a group project at school on passive society and the dangers of internet surveillance, my contribution focused on the idea of invasive digital advertising. I designed a series of pop-up style ads that appear on a computer screen. The more you would interact with them, the more they would multiply â€” creating an overwhelming experience that mirrors how online surveillance feeds into targeted advertising. This piece highlights how easily users can get caught in a cycle of clicking without thinking, while at the same time showing the manipulative nature of the systems behind these ads.</p>
+                </div>
+            </div>
+
+            <!-- Typography Experiments -->
+             <div class="project-card">
+            <div class="image-container carousel">
+            <div class="carousel-images">
+            <img src="font.jpg" alt="styling 1" class="project-image active">
+            <img src="typhography sketch.jpg" alt="styling 2" class="project-image">
+            <img src="1script.jpg" alt="styling 8" class="project-image">
+            <img src="script2.jpg" alt="styling 9" class="project-image">
+            <img src="2letter.jpg" alt="styling 5" class="project-image">
+            <img src="3letter.jpg" alt="styling 6" class="project-image">
+            <img src="4letter.jpg" alt="styling 7" class="project-image">
+            <img src="punk font.jpg" alt="styling 10" class="project-image">
+
+            </div>
+
+              <!-- Arrow buttons -->
+                <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+                <span>&#10094;</span>
+                </button>
+                <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+                <span>&#10095;</span>
+                </button>
+            </div>       
+
+
+                <div class="project-content">
+                    <h2 class="project-title">//typography experiments</h2>
+                </div>
+             </div>
+
+            <!-- Just For Men -->
+            <div class="project-card">
+                <div class="image-container">
+                    <video class="project-video" src="zine.mp4" muted loop></video>
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">//'just for men'- ai generated porn before flying cars</h2>
+                    <p class="project-subtitle">zine with ai graphics</p>
+                    <p class="project-description">this zine explores the issue of AI-generated pornography. My aesthetic choice was to make the bodies look deliberately unreal and obviously generated. By stripping away the illusion of realism, the work highlights the distance between human intimacy and machine-made imagery. The project raises questions about how algorithms normalize synthetic bodies, turning them into endlessly repeatable products, and what this means for our understanding of desire, consent, and representation.</p>
+                </div>
+            </div>
+
+<!-- Digital Credo -->
+            <div class="project-card">
+            <div class="image-container carousel">
+            <div class="carousel-images">
+            <img src="surrender.jpg" alt="credo 1" class="project-image">
+            <img src="credocross.jpg" alt="credo 2" class="project-image active">
+            <img src="cross credo2.jpg" alt="credo 3" class="project-image">
+            </div>
+
+               <!-- Arrow buttons -->
+        <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+            <span>&#10094;</span>
+        </button>
+        <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+            <span>&#10095;</span>
+        </button>
+    </div>
+                <div class="project-content">
+                    <h2 class="project-title">//digital credo</h2>
+                    <p class="project-subtitle">sculpture from tech waste</p>
+                    <p class="project-description">This work is a cross made from discarded technology, remnants of what we once considered new and valuable. We carry our devices like sacred objects, believe in algorithms, and search for answers in screens. Technology has become our new faith. With Digital Credo, I want to show how deep that reverence runs, while also raising questions about what we sacrifice in return.</p>
+                </div>
+            </div>
+
+            <!-- Screenprinted Tops -->
+            <div class="project-card">
+            <div class="image-container carousel">
+            <div class="carousel-images">
+            <img src="screenprintedtops.jpeg" alt="airbrush 1" class="project-image active">
+            <img src="polina.jpg" alt="airbrush 2" class="project-image">
+            <img src="rie.jpeg" alt="airbrush 2" class="project-image">
+            <img src="djotje.jpg" alt="airbrush 3" class="project-image">
+            <img src="djoa2.jpg" alt="airbrush 3" class="project-image">
+            <img src="top.jpeg" alt="airbrush 3" class="project-image">
+            </div>
+           <!-- Arrow buttons -->
+        <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+            <span>&#10094;</span>
+        </button>
+        <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+            <span>&#10095;</span>
+        </button>
+    </div>
+
+                <div class="project-content">
+                    <h2 class="project-title">//screenprinted tops</h2>
+                    <p class="project-subtitle">modeled by my beautiful girlfriends :P</p>
+                </div>
+            </div>
+
+            
+
+<!-- Make Up & Styling -->
+            <div class="project-card">
+            <div class="image-container carousel">
+            <div class="carousel-images">
+            <img src="ellie.jpg" alt="styling 1" class="project-image active">
+            <img src="bernie.jpg" alt="styling 2" class="project-image">
+            <img src="sitting.jpeg" alt="styling 3" class="project-image">
+            <img src="garage.jpg" alt="styling 3" class="project-image">
+            </div>
+
+                    <!-- Arrow buttons -->
+                <button class="carousel-btn prev" onclick="changeSlide(this, -1)">
+                <span>&#10094;</span>
+                </button>
+                <button class="carousel-btn next" onclick="changeSlide(this, 1)">
+                <span>&#10095;</span>
+                </button>
+            </div>
+
+
+                <div class="project-content">
+                    <h2 class="project-title">//make up & styling</h2>
+                    <p class="project-subtitle">for Margreeth Olsthorn</p>
+                    <p class="project-description">I love working with styling and creative direction. For this magazine shoot, conceptualized by a friend who also modeled in the images, I was given full creative freedom with the makeup. Drawing inspiration from the setting, a stark parking garage, I designed a look that complemented and contrasted with the surroundings.</p>
+                </div>
+            </div>
+
+
+            </div>
+        </div>
+    </main>
+<body>
+
+<script>
+
+// Video hover play/pause (for SINGLE videos only, not in carousels)
+const videos = document.querySelectorAll('.project-video');
+
+videos.forEach(video => {
+    video.muted = true;
+    video.loop = true;
+    
+    video.addEventListener('mouseenter', function() {
+        this.play();
+    });
+    
+    video.addEventListener('mouseleave', function() {
+        this.pause();
+    });
+});
+
+// Auto-play carousel on hover
+const carousels = document.querySelectorAll('.carousel');
+
+carousels.forEach(carousel => {
+    const items = carousel.querySelectorAll('.project-image');
+    let currentIndex = 0;
+    let intervalId = null;
+    
+    // Find the initially active item
+    items.forEach((item, index) => {
+        if (item.classList.contains('active')) {
+            currentIndex = index;
+        }
+    });
+    
+    function nextSlide() {
+        items[currentIndex].classList.remove('active');
+        // Pause video if it's a video element
+        if (items[currentIndex].tagName === 'VIDEO') {
+            items[currentIndex].pause();
+        }
+        
+        currentIndex = (currentIndex + 1) % items.length;
+        items[currentIndex].classList.add('active');
+        
+        // Play video if it's a video element
+        if (items[currentIndex].tagName === 'VIDEO') {
+            items[currentIndex].play().catch(err => console.log('Video play failed:', err));
+        }
+    }
+    
+    // Check if this carousel is in the GIF project card
+    const isGifCarousel = carousel.closest('.project-card')?.querySelector('.project-title')?.textContent.includes('//gifs');
+    const speed = isGifCarousel ? 2000 : 400;
+    
+    // Start auto-play on hover
+    carousel.addEventListener('mouseenter', function() {
+        // Play current video if it's a video
+        if (items[currentIndex].tagName === 'VIDEO') {
+            items[currentIndex].play().catch(err => console.log('Video play failed:', err));
+        }
+        intervalId = setInterval(nextSlide, speed);
+    });
+    
+    // Stop auto-play when mouse leaves
+    carousel.addEventListener('mouseleave', function() {
+        if (intervalId) {
+            clearInterval(intervalId);
+            intervalId = null;
+        }
+        // Pause current video if it's a video
+        if (items[currentIndex].tagName === 'VIDEO') {
+            items[currentIndex].pause();
+        }
+    });
+});
+
+// Contact Modal Functions
+function openContactModal() {
+    document.getElementById('contactModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeContactModal() {
+    document.getElementById('contactModal').classList.remove('active');
+    document.body.style.overflow = 'auto';
+}
+
+document.getElementById('contactModal').addEventListener('click', function(event) {
+    if (event.target === this) {
+        closeContactModal();
+    }
+});
+
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeContactModal();
+    }
+});
+</script>
+
+</body>
+</html>
